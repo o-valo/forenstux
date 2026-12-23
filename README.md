@@ -12,8 +12,9 @@ Built on Ubuntu 24.04 LTS (`noble`, amd64) with `debootstrap --variant=minbase`.
 
 **Beta 0.5.0-beta:** This is still a beta.
 
-Background articles and the test report (German):
-[zwischenmenschmaschinlich.de](https://zwischenmenschmaschinlich.de/)
+Background article and test report (German):
+- [ForensTux: ein Live-ISO für die Datenträger-Prüfung](https://zwischenmenschmaschinlich.de/beitraege/forenstux-ein-live-iso-fuer-die-datentraeger-pruefung.html)
+- [ForensTux 0.5.0-beta: Prüfstand und Testbericht](https://zwischenmenschmaschinlich.de/beitraege/forenstux-0-5-0-beta-pruefstand-und-testbericht.html)
 
 ## What it does
 

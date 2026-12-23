@@ -15,7 +15,8 @@ Basis ist Ubuntu 24.04 LTS (`noble`, amd64), gebaut mit
 **Beta 0.5.0-beta:** Das ist noch eine Beta.
 
 Hintergrundartikel und Testbericht:
-[zwischenmenschmaschinlich.de](https://zwischenmenschmaschinlich.de/)
+- [ForensTux: ein Live-ISO für die Datenträger-Prüfung](https://zwischenmenschmaschinlich.de/beitraege/forenstux-ein-live-iso-fuer-die-datentraeger-pruefung.html)
+- [ForensTux 0.5.0-beta: Prüfstand und Testbericht](https://zwischenmenschmaschinlich.de/beitraege/forenstux-0-5-0-beta-pruefstand-und-testbericht.html)
 
 ## Was es kann
 
