@@ -2,12 +2,13 @@
 
 <img src="ForensTux.jpg" alt="ForensTux" width="640">
 
+**Deutsch:** [README.ger.md](README.ger.md) · **English:** [README.md](README.md)
+
 A headless forensic live ISO. It boots on UEFI and Legacy BIOS, presents
 attached disks read-only, and lets a network agent inspect them and image them
 with `ddrescue` — without a desktop, without `snapd`, without `cloud-init`.
 
 Built on Ubuntu 24.04 LTS (`noble`, amd64) with `debootstrap --variant=minbase`.
-German documentation: [README.ger.md](README.ger.md).
 
 **Beta 0.5.0-beta:** This is still a beta.
 
@@ -143,4 +144,10 @@ sudo systemctl start wg-quick@wg0
 
 ## License
 
-AGPL-3.0-or-later. See [LICENSE](LICENSE).
+Copyright (C) 2026 Olav Surawski (o-valo).
+
+AGPL-3.0-or-later — see [LICENSE](LICENSE). Powered by AI
+
+This project was developed with the support of AI-assisted tools for the code changes and the documentation. The code, the tests and the architecture decisions come from a human being who is responsible for them; remaining defects are the responsibility of the project.
+
+The models used are not named. The tools used have no influence on the licence: the project remains under AGPL-3.0-or-later (see LICENSE).
