@@ -1,0 +1,13 @@
+# Echte Konfiguration enthält Passwörter — nie ins Repository
+forenstux.conf
+wg0.conf
+*.key
+*.gpg
+
+# Build-Artefakte und Logs
+build/
+*.iso
+.build*.log
+.boot*.log
+.qemu*.log
+.test-qemu*.sh
